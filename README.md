@@ -116,7 +116,7 @@ These are learning references rather than certification commitments. Managed Gen
 
 | Exercise | Scenario | Infrastructure concepts | Agentic focus | Cloud extension (optional) | Status |
 | --- | --- | --- | --- | --- | --- |
-| **01 — Concurrent Invoicing** | Multiple invoices are processed concurrently against the same order without exceeding its remaining billable amount. | Race conditions, per-order synchronization, business invariants, transaction safety and multi-instance limitations. | B.1 — Codex fundamentals and human-reviewed implementation. | Compare single- and multi-instance deployments after local verification; C.1–C.3 foundations first. | Planned |
+| [**01 — Concurrent Invoicing**](exercises/01-concurrent-invoicing/README.md) | Multiple invoices are processed concurrently against the same order without exceeding its remaining billable amount. | Race conditions, per-order synchronization, business invariants, transaction safety and multi-instance limitations. | B.1 — Codex fundamentals and human-reviewed implementation. | Compare single- and multi-instance deployments after local verification; C.1–C.3 foundations first. | Design in progress |
 
 Future exercises will be added after their problem statements and learning objectives have been defined. Each exercise will remain focused on a specific engineering problem rather than introduce unnecessary application complexity. Candidate cloud experiments include reliable queue consumers using SQS and dead-letter queues, resumable workflows with Step Functions, and observable multi-instance deployments. These will be scoped individually before implementation.
 
@@ -190,7 +190,7 @@ infrastructure-agentic-lab/
 └── docs/                  # Shared notes and lessons learned
 ```
 
-Only the README exists at initialization. The remaining files and directories will be introduced progressively as their purpose becomes clear.
+The root README, AGENTS.md and the first exercise specification are available. The remaining files and directories will be introduced progressively as their purpose becomes clear.
 
 ## 🛠️ Development Approach
 
@@ -206,6 +206,8 @@ Each exercise will follow a consistent engineering and learning cycle:
 8. **Document:** record technical decisions, test results, agent workflow, deployment observations, trade-offs and lessons learned.
 
 Human-led design and verification are fundamental to this project. Agents may challenge assumptions and propose alternatives, but the purpose of delegation is to strengthen learning rather than replace it.
+
+The laboratory is a transversal activity alongside the primary AI engineering projects, not a third full-scale product. Exercises stay bounded and may produce reusable components, patterns, deployment templates or agent skills. Generalize only after validating a concrete solution and identifying a genuine reuse case; future product ideas should start from a real user need, not a predetermined technology stack.
 
 ### Cloud and Agent Safety
 
@@ -246,8 +248,9 @@ Completed exercises will include documentation of the underlying theory, archite
 **Laboratory initialization — Track B.1 (Codex Fundamentals)** *(in progress)*
 
 - Repository foundation and three learning roadmaps defined (infrastructure, agentic development and AWS cloud operations).
-- First exercise identified: Concurrent Invoicing.
-- Next: establish repository-level agent instructions, specify the first exercise and implement it with a single Codex agent.
+- [Repository-level agent instructions](AGENTS.md) established.
+- [First exercise: Concurrent Invoicing](exercises/01-concurrent-invoicing/README.md) — design discussion in progress.
+- Next: agree the domain model, business invariants and test scenarios before implementation with a single Codex agent.
 - AWS learning track planned; no cloud resources, CI/CD pipelines or infrastructure as code have been implemented.
 - No infrastructure implementations, agent skills or automated tests have been added yet.
 
